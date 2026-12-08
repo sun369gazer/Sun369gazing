@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sun369gazing.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sun369gazing.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sun369gazing.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sun369gazing.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sun369gazing.com/"/>
+    <image:image><image:loc>https://sun369gazing.com/images/weyi-tlahtoani-telescope.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://sun369gazing.com/images/sun-through-the-fingers-poster.jpg</video:thumbnail_loc>
+      <video:title>Sun through the fingers</video:title>
+      <video:description>Sunlight and shadow through raised fingers, from the Sun369Gazing field notes.</video:description>
+      <video:content_loc>https://sun369gazing.com/videos/sun-through-the-fingers.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://sun369gazing.com/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sun369gazing.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sun369gazing.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sun369gazing.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sun369gazing.com/"/>
+  </url>
+  <url>
+    <loc>https://sun369gazing.com/ja/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sun369gazing.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sun369gazing.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sun369gazing.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sun369gazing.com/"/>
+  </url>
+</urlset>

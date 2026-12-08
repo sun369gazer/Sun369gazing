@@ -3,10 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sun369Gazing — A signal for deep minds</title>
-<meta name="description" content="Sun369Gazing is a gathering place for minds that have gone down many rabbit holes — sungazing, sacred geometry, and the questions that don't fit anywhere else.">
-<meta property="og:title" content="Sun369Gazing">
-<meta property="og:description" content="A signal for minds that have gone down many rabbit holes.">
+<title>Sun369Gazing · Sungazing, Sacred Geometry and the 3-6-9 Community</title>
+<link rel="alternate" hreflang="en" href="https://sun369gazing.com/"><link rel="alternate" hreflang="es" href="https://sun369gazing.com/es/"><link rel="alternate" hreflang="ja" href="https://sun369gazing.com/ja/"><link rel="alternate" hreflang="x-default" href="https://sun369gazing.com/">
+<meta name="description" content="Sun369Gazing is a community for minds that have gone down many rabbit holes: sungazing field notes and videos, sacred geometry, the 3-6-9, and sun worship through history.">
+<link rel="canonical" href="https://sun369gazing.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sun369gazing.com/">
+<meta property="og:title" content="Sun369Gazing · A signal for deep minds">
+<meta property="og:description" content="Sungazing, sacred geometry and the questions that don't fit anywhere else.">
+<meta property="og:image" content="https://sun369gazing.com/images/weyi-tlahtoani-telescope.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Sun369Gazing","url":"https://sun369gazing.com/","description":"A community for sungazing, sacred geometry and the 3-6-9.","author":{"@type":"Person","name":"Anthony Mora","alternateName":"Wēyi Tlahtoāni","sameAs":["https://www.youtube.com/@Moranthony369","https://www.tiktok.com/@brujopsychodesol","https://www.facebook.com/share/1CWCAm6nci/"]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -22,36 +29,67 @@ a{color:var(--sun)}
 .band{padding:clamp(56px,9vw,110px) 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>.langs{flex:none;width:100%;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:4px 0 12px;margin-bottom:6px;border-bottom:1px solid var(--line)}nav.open .links{flex-wrap:nowrap}nav .links .langs a{display:inline-block;font-size:15px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--mute)}nav .links .langs a[aria-current]{color:#1a1205;background:var(--gold);border-color:var(--gold)}#google_translate_element select{background:var(--deep);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 10px;font:inherit;font-size:15px}.menu-btn,.cta-sm{white-space:nowrap}:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .quote{word-break:auto-phrase}.goog-te-gadget{color:transparent!important;font-size:0!important}.goog-te-gadget select{font-size:15px!important}.goog-te-banner-frame,.skiptranslate>iframe{display:none!important}body{top:0!important}</style>
 </head>
 <body>
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:#0b0a14cc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px;position:relative}
+nav .logo{order:0}nav .links{order:1}nav .nav-r{order:2}
 .logo{font-family:Cinzel,serif;font-weight:700;letter-spacing:.04em;color:var(--ink);text-decoration:none;font-size:18px}
 .logo b{color:var(--gold)}
 nav .links{display:flex;gap:18px;flex-wrap:wrap}
 nav .links a{color:var(--mute);text-decoration:none;font-size:15px}
 nav .links a:hover{color:var(--ink)}
-.cta-sm{background:var(--gold);color:#1a1205!important;padding:8px 16px;border-radius:999px;font-weight:600}
-@media(max-width:600px){nav .links a:not(.cta-sm){display:none}}
+.cta-sm{background:var(--gold);color:#1a1205!important;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none}
+.nav-r{display:flex;align-items:center;gap:10px}
+.share-btn{display:grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:50%;background:var(--deep);color:var(--ink);cursor:pointer}
+@media(max-width:420px){nav .logo{font-size:15px!important;white-space:nowrap}.nav-r{gap:6px}.menu-btn{padding:0 11px;gap:6px}.share-btn{width:40px;height:40px}.cta-sm{padding:8px 13px!important}}
+.toast{white-space:nowrap;position:fixed;left:50%;top:76px;transform:translate(-50%,-8px);z-index:30;background:var(--gold);color:#1a1205;font-weight:600;font-size:15px;padding:10px 18px;border-radius:999px;opacity:0;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--deep);color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.menu-btn i{display:block;width:18px;height:2px;background:var(--gold);box-shadow:0 -6px 0 var(--gold),0 6px 0 var(--gold)}
+ nav .links{display:none;position:absolute;left:0;right:0;top:100%;max-width:520px;margin-left:auto;border-left:1px solid var(--line);background:#0b0a14f2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px max(5vw,18px) 16px;max-height:calc(100vh - 60px);overflow:auto}
+ nav.open .links{display:flex}
+ nav .links a{display:block;padding:14px 4px;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}
+ nav .links a:last-child{border-bottom:0
+
 </style>
 <nav>
   <div class="wrap">
     <a class="logo" href="#top">Sun<b>369</b>Gazing</a>
-    <div class="links">
+    <div class="nav-r">
+      <button class="share-btn" id="shareBtn" type="button" aria-label="Share"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Menu</button>
+    <a class="cta-sm" href="#join">Join</a>
+    </div>
+    <div class="links" id="menu"><div class="langs"><a href="./" lang="en" hreflang="en" aria-current="true">English</a><a href="es/" lang="es" hreflang="es">Español</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><span id="google_translate_element" title="Other languages"></span></div>
       <a href="#pillars">The 3·6·9</a>
       <a href="#signal">The Signal</a>
       <a href="#findings">Findings</a>
+      <a href="#rights">Know Your Rights</a>
       <a href="#sun-through-time">Sun Through Time</a>
+      <a href="#pantheons">Pantheons</a>
+      <a href="#roots">Roots of the Book</a>
+      <a href="#yahweh">The Name</a>
+      <a href="#tally">The Count</a>
+      <a href="#gnostics">The Gnostics</a>
+      <a href="#mora">Mora and Japan</a>
+      <a href="#craft">Witch and Warlock</a>
+      <a href="#rome-persia">Rome and Persia</a>
+      <a href="#hidden-names">Hidden Names</a>
+      <a href="#plasma">Plasma</a>
       <a href="#practice">The Practice</a>
-      <a class="cta-sm" href="#join">Join</a>
+      <a href="#join">Join the community</a>
     </div>
   </div>
 </nav>
 
 <style>
-.hero{position:relative;padding:clamp(40px,7vw,90px) 0 clamp(60px,8vw,100px);background:radial-gradient(ellipse 70% 60% at 50% 38%,#3a1d2a 0%,#1a1230 45%,var(--night) 80%)}
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:clamp(40px,7vw,90px) 0 clamp(60px,8vw,100px);background:var(--night)}
+.hero-photo{--sw:min(78vw,420px);--w:max(calc(var(--sw)*2.3),115vw);position:absolute;z-index:-2;width:var(--w);aspect-ratio:1080/1785;left:calc(50% - var(--w)*.565);top:calc(clamp(40px,7vw,90px) + var(--sw)/2 - var(--w)*1.6528*.409);background:url(images/hero-telescope.jpg) center/100% 100% no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% calc(clamp(40px,7vw,90px) + min(78vw,420px)/2),#0b0a1400 0,#0b0a1400 calc(min(78vw,420px)*.32),#0b0a1466 calc(min(78vw,420px)*.75)),linear-gradient(180deg,#0b0a1440 0%,#0b0a1455 40%,#0b0a14d9 70%,var(--night) 100%)}
+.hero p{text-shadow:0 1px 12px #0b0a14}.hero h1{text-shadow:0 2px 18px #0b0a14cc}
 .hero .wrap{display:grid;justify-items:center;text-align:center}
 .sigil{width:min(78vw,420px);aspect-ratio:1;margin-bottom:28px}
 .sigil .spin{transform-origin:200px 200px;animation:spin 90s linear infinite}
@@ -68,13 +106,14 @@ nav .links a:hover{color:var(--ink)}
 .btn:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 </style>
 <header class="hero" id="top">
+  <div class="hero-photo" aria-hidden="true"></div>
   <div class="wrap">
-    <svg class="sigil" viewBox="0 0 400 400" role="img" aria-label="A glowing sun inside a circle of nine points joined by the 3-6-9 triangle">
+    <svg class="sigil" viewBox="0 0 400 400" role="img" aria-label="A circle of nine points joined by the 3-6-9 triangle">
       <defs>
         <radialGradient id="sunG" cx="50%" cy="45%" r="55%">
           <stop offset="0" stop-color="#fff4d6"/><stop offset=".45" stop-color="#ffd98a"/><stop offset=".8" stop-color="#ff9a3d"/><stop offset="1" stop-color="#ff6a3d"/>
         </radialGradient>
-        <radialGradient id="haloG"><stop offset="0" stop-color="#ffb347" stop-opacity=".5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+        <radialGradient id="haloG"><stop offset="0" stop-color="#ffb347" stop-opacity=".15"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
       </defs>
       <circle cx="200" cy="200" r="190" fill="url(#haloG)"/>
       <g class="spin" fill="none" stroke="#ffb347" stroke-opacity=".28" stroke-width="1">
@@ -84,7 +123,6 @@ nav .links a:hover{color:var(--ink)}
         <circle cx="200" cy="200" r="150" stroke-opacity=".5"/><circle cx="200" cy="200" r="175" stroke-dasharray="2 8"/>
       </g>
       <g id="vortex"></g>
-      <circle class="pulse" cx="200" cy="200" r="44" fill="url(#sunG)"/>
     </svg>
     <h1>A signal for minds that went <span>down the rabbit hole</span></h1>
     <p>Sungazing, sacred geometry, and the questions that don't fit anywhere else. If you found this place, you were probably looking for it.</p>
@@ -157,11 +195,19 @@ h2{font-size:clamp(30px,4.5vw,44px)}
 .find-grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:30px}
 @media(max-width:760px){.find-grid{grid-template-columns:minmax(0,1fr)}}
 .clip{margin:0;background:var(--deep);border:1px solid var(--line);border-radius:20px;overflow:hidden;max-width:360px;justify-self:center;width:100%}
-.clip video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
+.clip video,.clip iframe{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover;border:0}
 .clip figcaption{padding:12px 16px;font-size:14px;color:var(--mute)}
 .warn{border:2px solid var(--ember);background:#ff6a3d1a;border-radius:16px;padding:18px 20px;margin-bottom:18px}
 .warn h3{color:var(--ember);font-family:Inter,system-ui,sans-serif;font-size:18px;margin:0 0 8px}
 .warn p{margin:0 0 8px}.warn p:last-child{margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:16px;margin-top:22px}
+.gallery figure{margin:0;background:var(--deep);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gallery img,.gallery video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#000}
+.gallery figcaption{padding:10px 14px;font-size:14px;color:var(--mute)}
+.findings .sub{margin-top:56px}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.socials a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--gold);border-radius:999px;color:var(--sun);text-decoration:none;font-weight:600;font-size:15px}
+.socials a:hover{background:#ffb3471a}
 </style>
 <section class="band findings" id="findings">
   <div class="wrap">
@@ -169,7 +215,7 @@ h2{font-size:clamp(30px,4.5vw,44px)}
     <p class="lede">We're here to show our findings and to connect with demigods, by human definition. Field notes, experiments and records from the practice, shared openly.</p>
     <div class="find-grid">
       <figure class="clip">
-        <video controls playsinline preload="metadata" src="videos/sungazing-homemade-telescope.mp4"></video>
+        <iframe src="https://www.youtube-nocookie.com/embed/MOFb1Fqilf8?rel=0&amp;playsinline=1" title="Anthony Mora sungazing with a homemade telescope" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <figcaption>Anthony Mora sungazing with a homemade telescope.</figcaption>
       </figure>
       <div>
@@ -182,6 +228,87 @@ h2{font-size:clamp(30px,4.5vw,44px)}
         <p class="lede">Safer ways to observe the sun: project its image through a telescope or pinhole onto white card and watch the card, never the eyepiece, or use proper eclipse glasses or a filtered solar telescope.</p>
       </div>
     </div>
+
+    <h3 class="sub">From the field</h3>
+    <p class="lede">Moments from the practice. The disclaimer above applies to every one of them.</p>
+    <div class="gallery">
+      <figure>
+        <img src="images/weyi-tlahtoani-telescope.jpg" width="445" height="960" alt="Anthony Mora, signed Wēyi Tlahtoāni, holding his homemade wooden telescope up toward the sun">
+        <figcaption>Wēyi Tlahtoāni at the wooden telescope.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="images/sun-through-the-fingers-poster.jpg" src="videos/sun-through-the-fingers.mp4" aria-label="Sunlight falling through raised fingers onto Anthony's face"></video>
+        <figcaption>Sun through the fingers: light and shadow on the face.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="images/sunlight-in-the-eye-poster.jpg" src="videos/sunlight-in-the-eye.mp4" aria-label="Close-up of a spot of sunlight resting on the eye"></video>
+        <figcaption>Sunlight on the eye, up close.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="images/sun-on-the-water-poster.jpg" src="videos/sun-on-the-water.mp4" aria-label="An open hand held over water reflecting the sun"></video>
+        <figcaption>The sun on the water, read through an open hand.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="images/reaching-for-the-sun-poster.jpg" src="videos/reaching-for-the-sun.mp4" aria-label="Anthony's arm stretched toward a blazing midday sun"></video>
+        <figcaption>Reaching for the sun: lead by example.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="images/sun-ritual-in-the-field-poster.jpg" src="videos/sun-ritual-in-the-field.mp4" aria-label="Anthony in a sunny field, arms opening and one hand raised to the sun"></video>
+        <figcaption>A movement ritual in the field, one hand to the sun.</figcaption>
+      </figure>
+    </div>
+    <h3 class="sub">Seen by others</h3>
+    <p class="lede">Strangers have noticed the practice too. A sungazing moment in a Portland parking lot was filmed by someone passing by and shared by @wtfportland.</p>
+    <div class="socials"><a href="https://www.instagram.com/wtfportland/" target="_blank" rel="noopener">Instagram · @wtfportland</a></div>
+    <p class="lede" style="margin-top:26px">More videos from the practice:</p>
+    <div class="socials">
+      <a href="https://www.youtube.com/@Moranthony369" target="_blank" rel="noopener me">YouTube · @Moranthony369</a>
+      <a href="https://www.tiktok.com/@brujopsychodesol" target="_blank" rel="noopener me">TikTok · @brujopsychodesol</a>
+      <a href="https://www.facebook.com/share/1CWCAm6nci/" target="_blank" rel="noopener me">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.rights{background:linear-gradient(180deg,var(--night),#14161e 50%,var(--night))}
+.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:26px;align-items:start;margin-top:26px}
+@media(max-width:760px){.rec{grid-template-columns:minmax(0,1fr)}}
+.rec figure{margin:0;max-width:380px;justify-self:center;width:100%}
+.rec video{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#000}
+.rec figcaption{font-size:14px;color:var(--mute);margin-top:8px;text-align:center}
+</style>
+<section class="band rights" id="rights">
+  <div class="wrap">
+    <h2>In the Light: Recording the Police</h2>
+    <p class="lede">What is done in the dark comes to the light. Recording officers doing their jobs in public is a protected right, and a steady camera keeps everyone honest, on both sides of the badge.</p>
+    <div class="rec">
+      <figure>
+        <video controls playsinline preload="none" poster="images/recording-the-deputy-poster.jpg" src="videos/recording-the-deputy.mp4" aria-label="Anthony openly recording a sheriff's deputy during an encounter outdoors"></video>
+        <figcaption>A deputy encounter, recorded openly by Anthony.</figcaption>
+      </figure>
+      <ol class="ops" style="margin-top:0">
+        <li><b>You can record.</b> Federal courts, including the Ninth Circuit that covers Oregon, protect filming police on duty in public. Oregon law also allows openly recording officers performing official duties in public (ORS 165.540). Keep the camera visible and keep your distance: recording never gives a right to interfere or trespass.</li>
+        <li><b>Ask: "Am I being detained?"</b> If the answer is no, you may calmly leave.</li>
+        <li><b>Say your rights out loud.</b> "I'm choosing to remain silent." Silence protects you only after you say it.</li>
+        <li><b>Don't consent to searches.</b> Say clearly, "I don't consent to searches," but never physically resist.</li>
+        <li><b>ID in Oregon.</b> There's no general law forcing people on foot to show ID, but drivers must show a license, and giving a false name is a crime. Giving your true name is often the safer choice.</li>
+        <li><b>Hands visible, voice calm.</b> Don't touch an officer or reach suddenly. Win the argument in court, not on the street.</li>
+        <li><b>Write it down.</b> Name, badge number, agency, time and place. Back the video up to the cloud right away, then talk to a lawyer or file a complaint if something was wrong.</li>
+      </ol>
+    </div>
+    <h3 class="sub">More encounters on camera</h3>
+    <div class="gallery">
+      <figure>
+        <iframe class="ytv" src="https://www.youtube-nocookie.com/embed/LnkltoHVbSQ?rel=0&amp;playsinline=1" title="Several sheriff's deputies beside their patrol cars, one leaning on a hood and giving a thumbs up" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <figcaption>July 2025: a group of deputies, calm on camera.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="images/deputy-august-2026-poster.jpg" src="videos/deputy-august-2026.mp4" aria-label="A sheriff's deputy talking with Anthony outside a grocery store"></video>
+        <figcaption>August 2026: a deputy outside the grocery store.</figcaption>
+      </figure>
+    </div>
+    <p class="note" style="margin-top:22px"><strong>Not legal advice.</strong> Laws differ from state to state and change over time. Words and definitions alone, even from a law dictionary, don't change how a court applies the law. For your own situation, talk to a lawyer or the ACLU of Oregon.</p>
+    <p class="quote" style="margin-top:30px">A camera is a candle. Keep it steady, keep it lit.</p>
   </div>
 </section>
 
@@ -230,6 +357,568 @@ h2{font-size:clamp(30px,4.5vw,44px)}
       <div class="date"><b>Islamic prayer and fasting</b><p>The five daily prayers are set by the sun's position: dawn, noon, afternoon, sunset and night. The Ramadan fast runs from dawn to sunset.</p></div>
       <div class="date"><b>Makar Sankranti</b><p>A Hindu festival marking the sun's move into Capricorn, one of the few Hindu holidays set by the solar calendar, around January 14.</p></div>
     </div>
+  </div>
+</section>
+
+<style>
+.panth{background:linear-gradient(180deg,var(--night),#1a1224 50%,var(--night))}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:26px}
+.pcard{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:22px}
+.pcard h3{font-size:24px;margin-bottom:4px}
+.pcard .era{font-size:14px;color:var(--gold);margin:0 0 14px}
+.gods{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.gods li{font-size:15px;color:var(--mute);padding:8px 12px;border-radius:10px;background:#0b0a1480}
+.gods b{color:var(--ink);margin-right:6px}
+.gods li.sun{background:#ffb3471f;border:1px solid #ffb34766}
+.gods li.sun b{color:var(--sun)}
+.key{font-size:14px;color:var(--mute);margin-top:12px}.key span{color:var(--sun)}
+</style>
+<section class="band panth" id="pantheons">
+  <div class="wrap">
+    <h2>The Pantheons</h2>
+    <p class="lede">Four great families of gods, from four corners of the world. Each had its own sun at the center. <span style="color:var(--sun)">Sun gods are lit in gold.</span></p>
+    <div class="pgrid">
+      <article class="pcard"><h3>Egypt</h3><p class="era">c. 3100 BC to AD 400</p><ul class="gods"><li class="sun"><b>Ra</b>the sun, king of the gods</li><li><b>Amun</b>"the hidden one," later fused as Amun-Ra</li><li><b>Osiris</b>death and rebirth</li><li><b>Isis</b>magic, the great mother</li><li><b>Horus</b>sky and kingship, the falcon</li><li><b>Set</b>desert, storm and chaos</li><li><b>Thoth</b>wisdom, writing and the moon</li><li><b>Anubis</b>guide of the dead</li><li><b>Ma'at</b>truth and cosmic order</li></ul></article>
+      <article class="pcard"><h3>Greece</h3><p class="era">c. 1500 BC to AD 400</p><ul class="gods"><li class="sun"><b>Helios</b>the sun, driving his chariot</li><li class="sun"><b>Apollo</b>light, music, prophecy, later the sun</li><li><b>Zeus</b>sky and thunder, king of Olympus</li><li><b>Hera</b>marriage, queen of the gods</li><li><b>Poseidon</b>the sea</li><li><b>Hades</b>the underworld</li><li><b>Athena</b>wisdom and strategy</li><li><b>Hermes</b>messenger, guide of souls</li><li><b>Dionysus</b>wine, ecstasy, rebirth</li></ul></article>
+      <article class="pcard"><h3>India</h3><p class="era">c. 1500 BC to today</p><ul class="gods"><li class="sun"><b>Surya</b>the sun, praised in the Gayatri</li><li><b>Agni</b>fire, the messenger to the gods</li><li><b>Indra</b>storm and war, king of the Vedic gods</li><li><b>Varuna</b>cosmic law and the waters</li><li><b>Brahma</b>the creator</li><li><b>Vishnu</b>the preserver, who descends as avatars</li><li><b>Shiva</b>the destroyer and transformer</li><li><b>Devi</b>the divine mother: Durga, Kali, Lakshmi</li><li><b>Ganesha</b>remover of obstacles</li></ul></article>
+      <article class="pcard"><h3>Mexico (Mexica)</h3><p class="era">c. AD 1325 to 1521, roots far older</p><ul class="gods"><li class="sun"><b>Tonatiuh</b>the Fifth Sun, our present age</li><li class="sun"><b>Huitzilopochtli</b>sun and war, patron of Tenochtitlan</li><li><b>Ometeotl</b>the dual creator, two-in-one</li><li><b>Quetzalcoatl</b>feathered serpent, wind, the morning star</li><li><b>Tezcatlipoca</b>the smoking mirror, night and fate</li><li><b>Tlaloc</b>rain and lightning</li><li><b>Coatlicue</b>earth mother, skirt of serpents</li><li><b>Mictlantecuhtli</b>lord of the dead</li><li><b>Mictecacihuatl</b>lady of the dead</li></ul></article>
+    </div>
+
+    <h3 class="sub">From many gods to one</h3>
+    <p class="lede">How the idea of a single God rose, step by step, across different peoples. Scholars still argue over the dates and the causes, but the path is clear.</p>
+    <ol class="tl">
+      <li><span class="when">c. 1500–1000 BC · India</span><h3>One truth, many names</h3><p>A Rigveda hymn (1.164.46) says the sages call the One by many names: Indra, Mitra, Varuna, Agni. The many gods begin to look like faces of one reality.</p></li>
+      <li><span class="when">c. 1353–1336 BC · Egypt</span><h3>Akhenaten and the Aten</h3><p>The pharaoh closes the old temples and worships only the sun disc, the Aten. After his death the old gods return and his name is erased from the monuments.</p></li>
+      <li><span class="when">Date debated, c. 1500–500 BC · Persia</span><h3>Zoroaster</h3><p>The prophet Zarathustra teaches that one wise lord, Ahura Mazda, stands above all, locked in a struggle between truth and the lie.</p></li>
+      <li><span class="when">c. 1000–500 BC · Israel</span><h3>From one god among many to the only God</h3><p>Early texts picture Yahweh among other gods (Psalm 82). The Shema declares, "Hear, O Israel: the Lord is one" (Deuteronomy 6:4). During the exile in Babylon the claim becomes total: "besides me there is no god" (Isaiah 44:6).</p></li>
+      <li><span class="when">c. 800–500 BC · India</span><h3>Brahman</h3><p>The Upanishads teach that behind every god and every self is one reality, Brahman, and that your inner self, Atman, is that same One.</p></li>
+      <li><span class="when">c. 570–350 BC · Greece</span><h3>The philosophers' God</h3><p>Xenophanes mocks gods made in human form and speaks of one god, greatest of all. Plato's Demiurge and Aristotle's Unmoved Mover follow.</p></li>
+      <li><span class="when">AD 380–392 · Rome</span><h3>The empire chooses one</h3><p>The Edict of Thessalonica makes Nicene Christianity the state religion, and laws under Theodosius ban the old sacrifices. The temples of the many gods are closed.</p></li>
+      <li><span class="when">AD 630 · Arabia</span><h3>Tawhid</h3><p>By Islamic tradition, Muhammad clears the 360 idols from the Kaaba in Mecca, proclaiming the absolute oneness of God.</p></li>
+      <li><span class="when">c. 1402–1472 · Texcoco, Mexico</span><h3>Nezahualcóyotl's unknown god</h3><p>The poet-king of Texcoco wrote of Tloque Nahuaque, "Lord of the Near and the Nigh," and Ipalnemohuani, "Giver of Life." Chronicles say he built a temple to this god with no image inside.</p></li>
+      <li><span class="when">c. 1469–1539 · Punjab</span><h3>Ik Onkar</h3><p>Guru Nanak founds Sikhism on two words: Ik Onkar, "There is one God."</p></li>
+      <li><span class="when">1521 · Mexico</span><h3>The conquest</h3><p>Spanish rule brings one God by the sword, but the old ones survive in hiding: Tonantzin's hill becomes the shrine of Guadalupe, and the dead are still honored every November.</p></li>
+    </ol>
+    <p class="quote" style="margin-top:34px">The many became one. But the one never stopped wearing many faces.</p>
+  </div>
+</section>
+
+<style>
+.roots{background:linear-gradient(180deg,var(--night),#16121e 50%,var(--night))}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:12px}
+.pair div{padding:14px 16px;background:var(--deep);font-size:15px;color:var(--mute)}
+.pair div+div{border-left:1px solid var(--line);background:#1b1733}
+.pair b{display:block;color:var(--sun);font-size:13px;letter-spacing:.02em;margin-bottom:4px}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}.pair div+div{border-left:0;border-top:1px solid var(--line)}}
+.absorb{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;list-style:none;padding:0}
+.absorb li{background:var(--deep);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;color:var(--mute)}
+.absorb b{color:var(--ink)}
+</style>
+<section class="band roots" id="roots">
+  <div class="wrap">
+    <h2>The Roots of the Book</h2>
+    <p class="lede">The Bible did not fall from the sky. Its oldest stories echo clay tablets written in Mesopotamia a thousand years and more before the Torah took its final form. Then each new faith grew by taking in the teachings around it.</p>
+
+    <ol class="tl" style="margin-top:30px">
+      <li><span class="when">c. 3400–3100 BC · Sumer</span><h3>Writing begins</h3><p>In cities like Uruk, scribes press wedge-shaped marks into wet clay: cuneiform, the oldest known writing. Temples, kings, gods and floods are recorded.</p></li>
+      <li><span class="when">c. 2000–1100 BC · Sumer and Babylon</span><h3>The first versions of familiar stories</h3><p>A great flood survived in a boat (Ziusudra, Atrahasis, and Utnapishtim in the Epic of Gilgamesh). A creation in which a god splits the primeval waters, Tiamat, into sky and earth (Enuma Elish). A paradise land, Dilmun. Kings who reigned for thousands of years before the flood. Laws like "an eye for an eye" in the Code of Hammurabi, c. 1754 BC.</p></li>
+      <li><span class="when">c. 1000–400 BC · Israel and Babylon</span><h3>The Torah takes shape</h3><p>Tradition credits Moses. Most scholars see older sources woven together, with the five books reaching their final form around the time of the Babylonian exile (586–538 BC), when Judeans lived in the very land of those older tablets.</p></li>
+      <li><span class="when">539–332 BC · Persian rule</span><h3>New ideas arrive</h3><p>Under Persian kings, Jewish thought takes in ideas also found in Zoroastrian teaching: angels and demons in ranks, a final judgment, the resurrection of the dead, and a growing adversary, Satan.</p></li>
+      <li><span class="when">c. 250–100 BC · Alexandria</span><h3>The Greek Bible</h3><p>The scriptures are translated into Greek, the Septuagint. Greek philosophy flows in: the <em>Logos</em>, the divine Word that opens the Gospel of John.</p></li>
+      <li><span class="when">c. AD 30–100 · Judea and Rome</span><h3>A new branch</h3><p>Followers of Yeshua write the New Testament in Greek. A Jewish movement becomes a faith for the whole empire.</p></li>
+      <li><span class="when">AD 325–397 · Rome</span><h3>The canon is chosen</h3><p>Councils define the creed (Nicaea, 325) and settle which books belong in the Bible (lists from 367, councils at Hippo and Carthage, 393–397). Other gospels, like the Gnostic texts later found at Nag Hammadi, are left out and many are destroyed.</p></li>
+      <li><span class="when">1054 to today</span><h3>The branches multiply</h3><p>East and West split into Orthodox and Catholic in 1054. The Protestant Reformation begins in 1517. Today there are thousands of Christian denominations, all from one root.</p></li>
+    </ol>
+
+    <h3 class="sub">Side by side: Gilgamesh and Genesis</h3>
+    <div class="pair"><div><b>EPIC OF GILGAMESH, TABLET XI</b>A god warns one man to build a great boat and save living things.</div><div><b>GENESIS 6–9</b>God warns Noah to build an ark and save his family and the animals.</div></div>
+    <div class="pair"><div><b>GILGAMESH</b>The boat comes to rest on a mountain, Nimush. A dove, a swallow and a raven are sent out to find land.</div><div><b>GENESIS</b>The ark comes to rest on the mountains of Ararat. A raven and a dove are sent out to find land.</div></div>
+    <div class="pair"><div><b>GILGAMESH</b>Utnapishtim offers a sacrifice, and the gods gather at its sweet smell.</div><div><b>GENESIS</b>Noah offers a sacrifice, and the Lord smells the pleasing aroma.</div></div>
+
+    <h3 class="sub">What the young faith absorbed</h3>
+    <p class="lede">As Christianity spread, it gave new meaning to customs and images that were already loved.</p>
+    <ul class="absorb">
+      <li><b>December 25</b>, the birthday of the Unconquered Sun</li>
+      <li><b>Sunday</b>, the day of the sun</li>
+      <li><b>The halo</b>, the sun-crown of Helios and Sol</li>
+      <li><b>Mother and child</b>, like Isis nursing Horus</li>
+      <li><b>The Logos</b>, from Greek philosophy</li>
+      <li><b>Saints</b> in the old gods' places</li>
+      <li><b>Churches</b> built on temple ground</li>
+      <li><b>Yule and evergreens</b> from northern winter feasts</li>
+    </ul>
+
+    <h3 class="sub">The mockery that became a crown</h3>
+    <p class="lede">Rome crucified rebels and nailed their crime above their heads. Above Yeshua it wrote <em>Iesus Nazarenus Rex Iudaeorum</em>, INRI: a charge of treason and a joke about a "king" dying like a slave. The crown of thorns and the purple robe were part of the same mockery. The cross itself was the empire's instrument of terror, and Christians rarely showed it in art until after Constantine ended crucifixion in the 300s. Today the mocking sign is carved in gold above altars, and the execution tool is worn as jewelry. The punishment became the pride.</p>
+    <p class="note" style="margin-top:22px"><strong>Scholars still debate</strong> how much was borrowed, how much came from a shared ancient world, and how much grew independently. Many believers see the old parallels as echoes of real events or of one truth working through every culture. The question is yours to weigh.</p>
+    <p class="quote" style="margin-top:30px">Know where your beliefs came from. Then decide what to keep.</p>
+  </div>
+</section>
+
+<style>
+.yhwh{background:linear-gradient(180deg,var(--night),#141a22 50%,var(--night))}
+.tetra{display:flex;flex-direction:row-reverse;justify-content:center;gap:10px;margin:28px 0 8px}
+.tetra>div{width:76px;padding:12px 6px;text-align:center;background:var(--deep);border:1px solid var(--line);border-radius:14px}
+.tetra .he{font-size:40px;color:var(--sun);line-height:1.1;font-family:serif}
+.tetra .lat{font-size:13px;color:var(--mute);margin-top:4px}
+.tetra-cap{text-align:center;font-size:15px;color:var(--mute);margin:0 0 20px}
+</style>
+<section class="band yhwh" id="yahweh">
+  <div class="wrap">
+    <h2>The Name: Yahweh Through Time</h2>
+    <p class="lede">Before he was the one God of the Bible, Yahweh was a god of the southern desert, with a home, a people, and, on some old pottery, a goddess beside him. The oldest records show how the name grew into the God of half the world.</p>
+
+    <div class="tetra" aria-label="YHWH in Hebrew letters, read right to left">
+      <div><div class="he">י</div><div class="lat">Yod · Y</div></div>
+      <div><div class="he">ה</div><div class="lat">He · H</div></div>
+      <div><div class="he">ו</div><div class="lat">Vav · W</div></div>
+      <div><div class="he">ה</div><div class="lat">He · H</div></div>
+    </div>
+    <p class="tetra-cap">YHWH, the four letters, read right to left. Most likely from <em>hayah</em>, "to be": "He who is," or "He who causes to be." At the burning bush: <em>Ehyeh asher ehyeh</em>, "I am who I am" (Exodus 3:14).</p>
+
+    <ol class="tl" style="margin-top:30px">
+      <li><span class="when">c. 1390–1352 BC · Soleb, Sudan</span><h3>The oldest record of the name</h3><p>On a temple of Pharaoh Amenhotep III, a list of conquered peoples names "the land of the Shasu of Yhw," desert nomads of the south. A later copy at Amarah West, under Ramses II, lists it beside "the Shasu of Seir," the hills of Edom.</p></li>
+      <li><span class="when">Memory kept in the Bible</span><h3>A god who came from the south</h3><p>The oldest poems agree: "Yahweh came from Sinai and dawned from Seir" (Deuteronomy 33:2), "God came from Teman" (Habakkuk 3:3). Moses learns of Yahweh while living with Jethro, a priest of Midian. Many scholars think desert tribes carried this god north into Canaan.</p></li>
+      <li><span class="when">c. 1200–900 BC · Canaan</span><h3>Yahweh meets El</h3><p>Canaan's high god was El, father of the gods, as the clay tablets of Ugarit show. The name Israel itself holds El, not Yahweh. In the Dead Sea Scrolls version of Deuteronomy 32:8–9, the Most High divides the nations among the sons of God, and Yahweh receives Jacob as his share. In time the two were seen as one.</p></li>
+      <li><span class="when">c. 840 BC · Moab</span><h3>The Mesha Stele</h3><p>King Mesha of Moab boasts that he took "the vessels of Yahweh" from the town of Nebo and dragged them before his own god, Chemosh. Here Yahweh is Israel's national god, one god among neighbors who each had their own.</p></li>
+      <li><span class="when">c. 800–700 BC · Sinai and Judah</span><h3>"Yahweh and his Asherah"</h3><p>At Kuntillet Ajrud, a desert way station, painted jars bless travelers by "Yahweh of Samaria and his Asherah" and "Yahweh of Teman and his Asherah." A tomb at Khirbet el-Qom says the same. Asherah was the mother goddess, once the wife of El.</p></li>
+      <li><span class="when">c. 622 BC · Jerusalem</span><h3>Josiah's reform</h3><p>King Josiah takes the Asherah out of Yahweh's temple, burns it, and tears down the shrines to other gods and to Yahweh alike outside Jerusalem (2 Kings 23). Worship is fixed in one city, to one god. A "book of the law," usually linked to Deuteronomy, is said to be found in the temple.</p></li>
+      <li><span class="when">c. 600 BC · Jerusalem</span><h3>The silver scrolls</h3><p>Two tiny silver amulets from a tomb at Ketef Hinnom carry the priestly blessing: "May Yahweh bless you and keep you" (Numbers 6:24–26). They are the oldest known text that also appears in the Bible.</p></li>
+      <li><span class="when">c. 540 BC · Babylon</span><h3>The only God</h3><p>In exile, with the temple destroyed, a prophet in the Isaiah tradition speaks for Yahweh: "I am Yahweh, and there is no other; besides me there is no god" (Isaiah 45:5). The national god becomes the God of all.</p></li>
+      <li><span class="when">c. 410 BC · Elephantine, Egypt</span><h3>The old ways survive far away</h3><p>Jewish soldiers on an island in the Nile keep their own temple to YHW. Their papyri even name a goddess, Anat-Yahu. Far from Jerusalem, the older, wider faith lived on.</p></li>
+      <li><span class="when">c. 300 BC onward</span><h3>The name goes silent</h3><p>The name becomes too holy to say. Readers say <em>Adonai</em>, "my Lord," instead, and the Greek Bible writes <em>Kyrios</em>, "Lord." Most English Bibles still print LORD in capitals where YHWH stands.</p></li>
+      <li><span class="when">AD 100–400 · Greek magic and Gnostic texts</span><h3>IAO</h3><p>In Greek, the name lives on as <em>Iao</em>, carved on amulets beside Abraxas. Some Gnostic texts make Ialdabaoth, the Demiurge, the jealous god of the Old Testament.</p></li>
+      <li><span class="when">AD 1200s–1800s · Europe</span><h3>Jehovah, then Yahweh</h3><p>Medieval Hebrew Bibles put the vowels of <em>Adonai</em> under YHWH as a reminder to say "Lord." Christian readers blended them into one word: Jehovah. In the 1800s scholars rebuilt the likely original sound from Greek writers who heard it: Yahweh.</p></li>
+    </ol>
+
+    <h3 class="sub">What Yahweh took from the gods around him</h3>
+    <div class="pair"><div><b>EL, IN THE UGARIT TABLETS</b>Father of the gods, the aged one, wise and kind, who lives where the rivers begin.</div><div><b>YAHWEH IN THE BIBLE</b>"God Most High," the Ancient of Days, creator, "merciful and gracious."</div></div>
+    <div class="pair"><div><b>BAAL</b>The storm god, "rider of the clouds," who thunders and defeats the sea and the serpent Lotan.</div><div><b>YAHWEH</b>"Rides on the clouds" (Psalm 68:4), thunders from heaven, and crushes the sea serpent Leviathan (Isaiah 27:1).</div></div>
+    <div class="pair"><div><b>ASHERAH</b>Mother goddess, wife of El, honored with sacred poles and trees.</div><div><b>YAHWEH</b>"And his Asherah" on the old jars, with her pole in his temple until Josiah removed it.</div></div>
+
+    <p class="note" style="margin-top:22px"><strong>Scholars still debate</strong> where Yahweh's worship began, whether "his Asherah" means a goddess or a sacred pole, and how fast the change to one God came. For believers, the same record can read as a people slowly learning who their God truly was.</p>
+    <p class="quote" style="margin-top:30px">Even the name of God has a history.</p>
+  </div>
+</section>
+
+<style>
+.tally{background:linear-gradient(180deg,var(--night),#1e1214 50%,var(--night))}
+.bars{display:grid;gap:16px;margin:26px 0 8px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mute);margin-bottom:6px}
+.bar .lab b{color:var(--ink)}
+.bar .track{height:26px;border-radius:8px;background:#ffffff0d;border:1px solid var(--line);overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--sun),#ff7a3d)}
+.bar .fill.tiny{width:2px;background:#e0534a}
+.cnt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:22px}
+.cnt article{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:20px}
+.cnt h3{font-size:21px;margin-bottom:10px}
+.cnt ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+.cnt ul b{color:var(--ink)}
+</style>
+<section class="band tally" id="tally">
+  <div class="wrap">
+    <h2>Who Killed More: God or Satan?</h2>
+    <p class="lede">Most people picture the devil as the great killer of the Bible. Count the deaths the text itself credits to each, and the picture flips.</p>
+
+    <h3 class="sub">The Old Testament</h3>
+    <div class="bars">
+      <div class="bar"><div class="lab"><b>God</b><span>2,821,364 by the Bible's own numbers</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+      <div class="bar"><div class="lab"><b>Satan</b><span>10</span></div><div class="track"><div class="fill tiny"></div></div></div>
+    </div>
+    <p class="note" style="margin-top:14px">Counted by Steve Wells in <em>Drunk with Blood: God's Killings in the Bible</em>: 158 separate killings by God, about 25 million if you estimate the ones the Bible gives no number for, like the Flood, Sodom and Gomorrah, and the firstborn of Egypt. Satan's 10 are Job's seven sons and three daughters (Job 1), and even those came after God gave him permission.</p>
+
+    <div class="cnt">
+      <article><h3>A few of God's largest</h3><ul>
+        <li><b>The Flood</b>: all life on earth but Noah's family (Genesis 7)</li>
+        <li><b>Sodom and Gomorrah</b>: whole cities by fire (Genesis 19)</li>
+        <li><b>The firstborn of Egypt</b>: every house (Exodus 12)</li>
+        <li><b>70,000</b> by plague after David's census (2 Samuel 24)</li>
+        <li><b>185,000</b> Assyrians in one night by an angel (2 Kings 19)</li>
+        <li><b>500,000</b> Israelites in one battle (2 Chronicles 13)</li>
+      </ul></article>
+      <article><h3>The census riddle</h3><ul>
+        <li>In <b>2 Samuel 24</b>, written earlier, <b>Yahweh</b> moves David to take the census, then kills 70,000 for it.</li>
+        <li>In <b>1 Chronicles 21</b>, written centuries later, in the Persian or early Greek era, the same story says <b>Satan</b> moved David.</li>
+        <li>The blame shifts as Satan grows from <em>ha-satan</em>, "the accuser" in God's own court in Job, into God's enemy.</li>
+      </ul></article>
+    </div>
+
+    <h3 class="sub">The New Testament</h3>
+    <div class="cnt">
+      <article><h3>Deaths credited to God</h3><ul>
+        <li><b>Ananias and Sapphira</b>: 2, fall dead for lying about money (Acts 5)</li>
+        <li><b>Herod Agrippa</b>: 1, struck by an angel and eaten by worms (Acts 12:23)</li>
+        <li><b>Revelation</b>, still to come: a fourth of the earth (6:8), then a third of mankind (9:15), 7,000 in an earthquake (11:13), and blood as high as horses' bridles (14:20)</li>
+      </ul></article>
+      <article><h3>Deaths credited to Satan</h3><ul>
+        <li><b>Directly: none.</b> Jesus calls him "a murderer from the beginning" (John 8:44), but no death is told as his act.</li>
+        <li>He <b>enters Judas</b> before the betrayal (Luke 22:3).</li>
+        <li>Demons send <b>2,000 pigs</b> into the sea (Mark 5), the only bodies.</li>
+        <li>In Revelation the beast he empowers <b>kills those who won't worship</b> it (13:15).</li>
+      </ul></article>
+      <article><h3>Jesus himself</h3><ul>
+        <li><b>Kills no one.</b> He heals, and raises the dead: Jairus' daughter, the widow's son at Nain, Lazarus.</li>
+        <li>The only thing he destroys is a <b>fig tree</b> (Mark 11).</li>
+        <li>He is the one killed, by Rome.</li>
+      </ul></article>
+    </div>
+
+    <p class="note" style="margin-top:22px"><strong>How believers read it:</strong> the giver of all life has the right to take it, these deaths are judgment, and Satan's real work is deception, the death of the soul rather than the body. <strong>How skeptics read it:</strong> the book's own numbers show who holds the sword. Both start from the same verses.</p>
+    <p class="quote" style="margin-top:30px">The one we were taught to fear killed ten. Count for yourself.</p>
+  </div>
+</section>
+
+<style>
+.gnosis{background:linear-gradient(180deg,var(--night),#121a1c 50%,var(--night))}
+.cosmo{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.cosmo li{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;color:var(--mute)}
+.cosmo li b{display:block;color:var(--sun);font-size:16px;margin-bottom:2px}
+.cosmo li:nth-child(1){margin:0 0%}.cosmo li:nth-child(2){margin:0 3%}.cosmo li:nth-child(3){margin:0 6%}.cosmo li:nth-child(4){margin:0 9%}.cosmo li:nth-child(5){margin:0 12%}
+.hyp{margin-top:22px;background:linear-gradient(135deg,#1b1733,#241628);border:1px solid var(--line);border-radius:20px;padding:24px}
+.hyp h3{font-size:26px;margin-bottom:4px}
+.hyp .era{font-size:14px;color:var(--gold);margin:0 0 14px}
+.hyp p{color:var(--mute);font-size:16px;margin:0 0 12px}
+</style>
+<section class="band gnosis" id="gnostics">
+  <div class="wrap">
+    <h2>The Gnostics: The Knowers</h2>
+    <p class="lede">In the first centuries after Yeshua, many Christians did not believe you were saved by faith or by blood. You were saved by <em>gnosis</em>, Greek for knowing: waking up to the divine spark already inside you. They were among the earliest Christians, and the church that won wrote them out.</p>
+
+    <h3 class="sub">How they started</h3>
+    <ol class="tl" style="margin-top:20px">
+      <li><span class="when">Before and around AD 30–100</span><h3>Many rivers meet</h3><p>Plato's idea of a perfect world behind this one, Jewish mysticism, Egyptian Hermetic teachings, and Persian light-versus-darkness all flowed together in cities like Alexandria. Acts 8 names Simon Magus of Samaria, whom later bishops called the father of all heresy.</p></li>
+      <li><span class="when">c. AD 120–140 · Alexandria</span><h3>Basilides</h3><p>Teaches a God beyond all names and 365 heavens, ruled by the archon Abraxas, the same 365 you saw in Hidden Names.</p></li>
+      <li><span class="when">c. AD 136–160 · Alexandria and Rome</span><h3>Valentinus</h3><p>A brilliant poet-teacher in Rome who, by one early account, was nearly chosen as its bishop. His school spread across the empire. The Gospel of Truth may be his.</p></li>
+      <li><span class="when">AD 100–300</span><h3>The hidden gospels</h3><p>The Gospel of Thomas: "The kingdom is inside you, and it is outside you." The Gospel of Mary, where Mary Magdalene teaches the apostles. The Gospel of Judas, the Apocryphon of John, the Gospel of Philip.</p></li>
+      <li><span class="when">AD 216–274 · Persia</span><h3>Mani</h3><p>A prophet who blends Christ, Zoroaster and the Buddha into one religion of light, Manichaeism, which spreads from Rome to China. The Persian king has him put to death.</p></li>
+    </ol>
+
+    <h3 class="sub">What they taught</h3>
+    <ul class="cosmo">
+      <li><b>The Monad</b>The true God, beyond thought and beyond names. Pure light, with no anger and no jealousy.</li>
+      <li><b>The Pleroma, "the Fullness"</b>Pairs of divine beings, the aeons, flowing out from the One like rays from the sun.</li>
+      <li><b>Sophia, Wisdom</b>The youngest aeon reaches to know the One on her own and, in that fall, gives birth to a flawed son.</li>
+      <li><b>Ialdabaoth, the Demiurge</b>Blind to what is above him, he builds this material world with his archons and declares, "I am God, and there is no other," the very words of Isaiah 45.</li>
+      <li><b>You</b>A spark of the true light caught in a body. Christ comes not to pay for sin but to wake you up and show you the way home.</li>
+    </ul>
+    <p class="lede" style="margin-top:18px">Some texts even read Eden backwards: the serpent who offers the fruit of knowledge is the liberator, and the god who forbids it is the jailer.</p>
+
+    <h3 class="sub">How they were swallowed</h3>
+    <ol class="tl" style="margin-top:20px">
+      <li><span class="when">c. AD 180 · Lyon</span><h3>Against Heresies</h3><p>Bishop Irenaeus writes five books attacking the Gnostics and argues for exactly four gospels. For 1,700 years, almost all we knew of the Gnostics came from their enemies.</p></li>
+      <li><span class="when">AD 313–325</span><h3>The empire joins the church</h3><p>Constantine legalizes Christianity and calls the Council of Nicaea. Now one version of the faith has the emperor's power behind it.</p></li>
+      <li><span class="when">AD 367 · Alexandria</span><h3>Twenty-seven books</h3><p>Bishop Athanasius sends an Easter letter naming the 27 books of today's New Testament and warning against "secret" books.</p></li>
+      <li><span class="when">Late 300s · Nag Hammadi, Egypt</span><h3>Buried in a jar</h3><p>Someone, perhaps monks near a monastery, seals 13 leather-bound books in a clay jar and hides it in the cliffs.</p></li>
+      <li><span class="when">AD 380–385</span><h3>Heresy becomes a crime</h3><p>The Edict of Thessalonica brands all other Christians "heretics." In 385, Bishop Priscillian of Ávila, accused of Gnostic and Manichaean teaching and magic, is beheaded at Trier, the first Christian executed by Christians for heresy.</p></li>
+      <li><span class="when">What was kept</span><h3>Sucked into the faith that won</h3><p>Their language survived inside the Bible: the Word and the light shining in the darkness (John 1), Paul's "rulers of this age" and powers in the heavens. The monks' search for inner light carried their spirit on.</p></li>
+      <li><span class="when">1209–1229 · France</span><h3>The Cathars</h3><p>A Gnostic-style faith rises again in southern France. The pope calls a crusade against it, and at Béziers the town is massacred.</p></li>
+      <li><span class="when">1945 · Egypt</span><h3>The jar is opened</h3><p>A farmer digging near Nag Hammadi finds the jar: 52 texts, including the complete Gospel of Thomas. The Gnostics speak in their own words for the first time in 1,600 years. In Iraq, the Mandaeans, a small Gnostic people, still keep their faith today.</p></li>
+    </ol>
+
+    <h3 class="sub">The scholar the mob silenced</h3>
+    <div class="hyp">
+      <h3>Hypatia of Alexandria</h3>
+      <p class="era">c. 355–415 · philosopher, mathematician, astronomer</p>
+      <p>The most famous teacher in Alexandria. She taught Plato and the One, the stars and mathematics, to pagans and Christians alike, and advised the Roman prefect Orestes. She was not a Gnostic, but she stood for the same thing: reaching the divine through the mind.</p>
+      <p>Orestes was locked in a power struggle with the city's bishop, Cyril. Rumors spread that Hypatia was keeping the two apart, and that she bewitched the prefect with magic. In March 415 a Christian mob, led by a church reader named Peter, pulled her from her carriage, dragged her into a church, and tore her apart.</p>
+      <p>No one was punished. Cyril was later made a saint. Many historians mark her death as the moment free philosophy in Alexandria gave way to the church's rule, though they still argue how much Cyril himself was to blame.</p>
+    </div>
+
+    <p class="note" style="margin-top:22px"><strong>Scholars debate</strong> whether "Gnosticism" was ever one movement or is a label for many different groups. Christians of the time saw the fight as defending the truth handed down from the apostles. The Gnostics saw it as the jailer's world trying to keep its prisoners asleep.</p>
+    <p class="quote" style="margin-top:30px">They burned the books, but the spark doesn't burn.</p>
+  </div>
+</section>
+
+<style>
+.mora{background:linear-gradient(180deg,var(--night),#1f1218 50%,var(--night))}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.mgrid article{background:var(--deep);border:1px solid var(--line);border-radius:16px;padding:18px}
+.mgrid .lang{font-size:13px;color:var(--gold);letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.mgrid h3{font-size:20px;margin-bottom:6px}
+.mgrid p{font-size:15px;color:var(--mute);margin:0}
+.jp{font-family:serif;color:var(--sun);font-size:22px;margin-right:6px}
+.eyes{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:22px;font-size:15px}
+.eyes div{padding:12px 14px;border-top:1px solid var(--line);color:var(--mute);background:var(--deep)}
+.eyes div:nth-child(-n+3){border-top:0;background:#1b1733;color:var(--gold);font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.eyes div:nth-child(3n+1){color:var(--ink);font-weight:600}
+.eyes .s{color:var(--sun)}
+</style>
+<section class="band mora" id="mora">
+  <div class="wrap">
+    <h2>Mora: One Name, Many Worlds</h2>
+    <p class="lede">The founder of this site is Anthony Mora. Hear his last name in different languages, and it opens doors: to a fruit, a pause, a night spirit, and the rhythm of the land of the rising sun.</p>
+
+    <h3 class="sub">What Mora means</h3>
+    <div class="mgrid">
+      <article><p class="lang">Spanish</p><h3>Blackberry, mulberry</h3><p>Many Spanish surnames come from plants or places. A family "de la Mora" may have lived by the mulberry trees.</p></article>
+      <article><p class="lang">Spain and Portugal</p><h3>A place</h3><p>There are towns named Mora near Toledo in Spain and in Portugal, and many surnames came from the town a family left.</p></article>
+      <article><p class="lang">Al-Andalus</p><h3>Moro, the Moor?</h3><p>Some genealogists link it to <em>moro</em>, the North African Muslims who ruled much of Spain for about 700 years. That origin is still debated.</p></article>
+      <article><p class="lang">Latin</p><h3>Delay, a pause</h3><p>In Latin, <em>mora</em> is the space between, the pause before what comes next.</p></article>
+      <article><p class="lang">Slavic folklore</p><h3>The night visitor</h3><p>Mora, or Mara, is a spirit said to sit on the chest of sleepers: the old explanation for sleep paralysis. The English "night<em>mare</em>" shares the root.</p></article>
+      <article><p class="lang">Japan</p><h3>The beat of the language</h3><p>In linguistics a <em>mora</em> is a unit of sound timing, and Japanese is the classic mora-timed language. Haiku are counted in morae: 5, 7, 5.</p></article>
+    </div>
+
+    <h3 class="sub">Echoes in Japanese</h3>
+    <div class="mgrid">
+      <article><h3><span class="jp">モーラ</span>mōra</h3><p>The sound units that measure every Japanese word and every haiku.</p></article>
+      <article><h3><span class="jp">もらう</span>morau</h3><p>"To receive," "to be given." The closest everyday word.</p></article>
+      <article><h3><span class="jp">森</span>mori</h3><p>"Forest."</p></article>
+      <article><h3><span class="jp">守る</span>mamoru</h3><p>"To protect." A different sound with a kindred feel.</p></article>
+    </div>
+
+    <h3 class="sub">Amaterasu, the sun of Japan</h3>
+    <p class="lede">Japan calls itself <em>Nihon</em>, "origin of the sun," and its flag is a red sun disk. Its sun goddess, Amaterasu, "shining in heaven," was born from the <strong>left eye</strong> of the creator Izanagi as he washed after returning from the underworld. The moon god Tsukuyomi came from his right eye.</p>
+    <ol class="tl" style="margin-top:20px">
+      <li><span class="when">The cave</span><h3>The sun hides</h3><p>Wounded by her storm-god brother Susanoo, Amaterasu shuts herself in the cave Ama-no-Iwato, and the world goes dark.</p></li>
+      <li><span class="when">The mirror</span><h3>The light sees itself</h3><p>The gods hang a sacred mirror, Yata no Kagami, outside the cave. The goddess Uzume dances and the gods roar with laughter. Amaterasu peeks out, sees her own radiance in the mirror, and light returns.</p></li>
+      <li><span class="when">The treasures</span><h3>Mirror, sword and jewel</h3><p>She gives them to her grandson Ninigi, and they become Japan's imperial regalia. The mirror is said to rest at the Ise Grand Shrine, rebuilt every 20 years, next in 2033.</p></li>
+    </ol>
+
+    <h3 class="sub">The sun eye and the moon eye</h3>
+    <div class="eyes">
+      <div>Tradition</div><div>Left eye</div><div>Right eye</div>
+      <div>Japan · Amaterasu</div><div class="s">Sun</div><div>Moon</div>
+      <div>China · Pangu</div><div class="s">Sun</div><div>Moon</div>
+      <div>Egypt · Horus</div><div>Moon</div><div class="s">Sun</div>
+      <div>Anthony Mora</div><div class="s">Sun</div><div>Moon</div>
+    </div>
+    <p class="lede" style="margin-top:14px">Since childhood Anthony has felt his left eye as his sun eye and his right as his moon eye, the same pairing as Amaterasu and Pangu.</p>
+    <figure class="eyefig">
+      <video controls playsinline preload="none" poster="images/the-sun-eye-poster.jpg" src="videos/the-sun-eye.mp4" aria-label="Anthony covering one eye while sunlight falls on the other, with the words Nimitztlazohtla and Quetzalcoatl"></video>
+      <figcaption>The sun eye. <em>Nimitztlazohtla</em> means "I love you" in Nahuatl.</figcaption>
+    </figure>
+<style>.ytv{display:block;width:100%;aspect-ratio:9/16;border:0;background:#000}.eyefig{margin:18px auto 0;max-width:340px}.eyefig video{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#000}.eyefig figcaption{font-size:14px;color:var(--mute);margin-top:8px;text-align:center}</style>
+
+    <h3 class="sub">Mirrors across the ocean</h3>
+    <div class="pair"><div><b>JAPAN</b>Amaterasu's sacred mirror draws the sun back into the world.</div><div><b>MEXICO</b>Tezcatlipoca, "smoking mirror," sees all, and the <em>tlamatini</em>, the wise one, was said to hold a mirror up to others so they could know themselves.</div></div>
+    <div class="pair"><div><b>JAPAN</b>The sun goddess is the ancestor of the emperors.</div><div><b>MEXICO AND PERU</b>The Mexica called themselves the people of the sun, Huitzilopochtli's warriors, and the Inca kings were the sons of Inti, the sun.</div></div>
+
+    <p class="note" style="margin-top:22px"><strong>To be clear:</strong> these are echoes, not proof of a family line. Words in different languages often sound alike by chance, and the Japanese <em>mora</em> was borrowed from Latin. But the sun, the eye and the mirror show up again and again wherever people have looked up.</p>
+    <p class="quote" style="margin-top:30px">A name is a mirror. Look into it long enough and the sun looks back.</p>
+  </div>
+</section>
+
+<style>
+.craft{background:linear-gradient(180deg,var(--night),#16181f 50%,var(--night))}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.words article{background:var(--deep);border:1px solid var(--line);border-radius:16px;padding:18px}
+.words .root{font-size:13px;color:var(--gold);letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.words h3{font-size:22px;margin-bottom:6px}
+.words p{font-size:15px;color:var(--mute);margin:0}
+.opus{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:22px}
+.opus div{border-radius:16px;padding:18px;border:1px solid var(--line)}
+.opus h3{font-size:20px;margin-bottom:2px}
+.opus .g{font-size:13px;letter-spacing:.04em;margin:0 0 8px;opacity:.85}
+.opus p{font-size:15px;margin:0}
+.o1{background:#0d0c10;color:#cfc8d8}.o2{background:#e9e6ef;color:#26222e}.o3{background:#e7b93b;color:#2a1d05}.o4{background:#8e1e2a;color:#f7e6e8}
+.ops{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;counter-reset:op}
+.ops li{counter-increment:op;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 56px;position:relative;font-size:15px;color:var(--mute)}
+.ops li::before{content:counter(op);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1a1205;font-weight:700;display:grid;place-items:center;font-size:14px}
+.ops b{color:var(--ink)}.ops em{color:var(--sun);font-style:normal}
+</style>
+<section class="band craft" id="craft">
+  <div class="wrap">
+    <h2>Witch, Warlock, Brujo: What the Words Really Mean</h2>
+    <p class="lede">Before they were insults, these were names for people who worked with plants, fire, stars and the mind. Strip away the fear, and what's left is the oldest science of all: transformation.</p>
+
+    <h3 class="sub">The words</h3>
+    <div class="words">
+      <article><p class="root">Old English · wicca, wicce</p><h3>Witch</h3><p>The man was a <em>wicca</em>, the woman a <em>wicce</em>, from <em>wiccian</em>, "to work magic." The deeper root is uncertain. The popular "wise one" reading is modern and debated, but witches were the village healers, midwives and herb-knowers.</p></article>
+      <article><p class="root">Old English · wǣr-loga</p><h3>Warlock</h3><p>Originally not a male witch at all. <em>Wǣr</em> means oath or covenant, and <em>loga</em> means liar: an "oath-breaker," a traitor, later the devil. Scotland turned it into "sorcerer" much later. Real male witches were simply witches.</p></article>
+      <article><p class="root">Middle English · wys + -ard</p><h3>Wizard</h3><p>"One who is wise." In the 1400s it meant a philosopher or sage before it meant a spell-caster.</p></article>
+      <article><p class="root">Old Persian · magu-</p><h3>Magic, Magi</h3><p>The Magi were Zoroastrian priests and star-readers of Persia, like the wise men who followed the star. "Magic" was simply their art.</p></article>
+      <article><p class="root">Greek · pharmakeia</p><h3>Pharmacy</h3><p>The New Testament word translated "witchcraft" (Galatians 5:20) is <em>pharmakeia</em>: the making of drugs and potions. The witch and the pharmacist share one word.</p></article>
+      <article><p class="root">Latin · sortiarius</p><h3>Sorcerer</h3><p>"One who casts lots," who reads fate from what falls.</p></article>
+      <article><p class="root">Spanish · origin uncertain</p><h3>Brujo, bruja</h3><p>A word found only in Spain and Portugal, probably older than Latin. In the Americas it grew beside the <em>curandero</em>, the healer who cures with herbs, eggs, smoke and prayer.</p></article>
+      <article><p class="root">Nahuatl</p><h3>Nahualli, tlamatini, ticitl</h3><p>The <em>nahualli</em> could take an animal form. The <em>tlamatini</em> was "one who knows," the teacher. The <em>ticitl</em> was the healer and midwife. Each was respected, until the Inquisition called them all devil-worshipers.</p></article>
+    </div>
+
+    <h3 class="sub">The Great Work</h3>
+    <p class="lede"><em>Alchemy</em> comes from the Arabic <em>al-kīmiyā</em>, from Greek <em>khēmeia</em>, perhaps from <em>Kemet</em>, "the black land," Egypt's own name. Its legendary founder is Hermes Trismegistus, whose Emerald Tablet says: <em>as above, so below</em>. Outwardly, alchemists sought to turn lead into gold. Inwardly, they sought to turn a person into gold. The work moved through four colors:</p>
+    <div class="opus">
+      <div class="o1"><h3>Nigredo</h3><p class="g">BLACKENING · melanosis</p><p>The death of the old self. Burning, rotting, the dark night. Everything false is broken down.</p></div>
+      <div class="o2"><h3>Albedo</h3><p class="g">WHITENING · leukosis</p><p>Washing and purifying. The ashes are cleaned and the soul becomes clear, like moonlight.</p></div>
+      <div class="o3"><h3>Citrinitas</h3><p class="g">YELLOWING · xanthosis</p><p>The dawn. Solar light breaks in, and insight and awareness wake.</p></div>
+      <div class="o4"><h3>Rubedo</h3><p class="g">REDDENING · iosis</p><p>Union of opposites, sun and moon, the red king and white queen: the Philosopher's Stone, a whole and living self.</p></div>
+    </div>
+
+    <h3 class="sub">The seven operations</h3>
+    <p class="lede">Later alchemists described the work as seven steps, each done in the lab and in the soul. Their motto was <em>solve et coagula</em>: dissolve, then bind together again.</p>
+    <ol class="ops">
+      <li><b>Calcination</b>: burning to ash. <em>Inside:</em> burning away pride and false beliefs.</li>
+      <li><b>Dissolution</b>: dissolving the ash in water. <em>Inside:</em> letting feelings flow and old walls melt.</li>
+      <li><b>Separation</b>: filtering what is pure from what is not. <em>Inside:</em> choosing what to keep.</li>
+      <li><b>Conjunction</b>: joining what was kept. <em>Inside:</em> uniting masculine and feminine, mind and heart.</li>
+      <li><b>Fermentation</b>: rotting into new life. <em>Inside:</em> inspiration, a new spirit taking root.</li>
+      <li><b>Distillation</b>: boiling and condensing again and again. <em>Inside:</em> refining, meditation, rising above.</li>
+      <li><b>Coagulation</b>: the essence made solid. <em>Inside:</em> the Stone, a self that lives what it knows.</li>
+    </ol>
+
+    <h3 class="sub">Who did the work</h3>
+    <ol class="tl" style="margin-top:20px">
+      <li><span class="when">c. AD 300 · Egypt</span><h3>Zosimos of Panopolis</h3><p>Writes the oldest surviving alchemical books, with visions of a man torn apart and reborn in a bowl of fire.</p></li>
+      <li><span class="when">c. AD 800 · Arab world</span><h3>Jabir ibn Hayyan</h3><p>Lab methods like distillation and crystallization take shape, and the art passes to Europe through Spain.</p></li>
+      <li><span class="when">1493–1541 · Switzerland</span><h3>Paracelsus</h3><p>Turns alchemy toward medicine: the point is not gold but healing. Modern pharmacology grows from his work.</p></li>
+      <li><span class="when">1600s · England</span><h3>Isaac Newton</h3><p>Writes over a million words on alchemy, more than on physics.</p></li>
+      <li><span class="when">1940s · Switzerland</span><h3>Carl Jung</h3><p>Shows that the alchemists' stages map the inner work of becoming whole, which he called individuation.</p></li>
+    </ol>
+
+    <p class="note" style="margin-top:22px"><strong>Why the stigma?</strong> From about 1450 to 1750, Europe's witch trials killed tens of thousands, most of them women, and many were healers and herbalists. The word became a weapon. The real meaning was always closer to this: someone who knows how to change things, starting with themselves.</p>
+    <p class="quote" style="margin-top:30px">Lead into gold was never about the metal.</p>
+  </div>
+</section>
+
+<style>
+.cycle{background:linear-gradient(180deg,var(--night),#1a1616 50%,var(--night))}
+.gen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:22px}
+.gen article{background:var(--deep);border:1px solid var(--line);border-radius:16px;padding:16px}
+.gen .who{font-size:13px;color:var(--gold);letter-spacing:.04em;text-transform:uppercase;margin:0 0 4px}
+.gen h3{font-size:20px;margin-bottom:6px}
+.gen p{font-size:15px;color:var(--mute);margin:0}
+</style>
+<section class="band cycle" id="rome-persia">
+  <div class="wrap">
+    <h2>Rome and Persia, America and Iran</h2>
+    <p class="lede">For almost 700 years, Rome and Persia fought over the same borderlands, broke the same peace treaties, and passed the same grudges from father to son. Today the West and Iran are living a story with the same shape. History doesn't repeat exactly, but patterns do, in empires as in families.</p>
+
+    <h3 class="sub">The old war: Rome vs Persia, 53 BC to AD 651</h3>
+    <ol class="tl" style="margin-top:20px">
+      <li><span class="when">53 BC · Carrhae</span><h3>The first humiliation</h3><p>Parthian horse archers destroy the army of Crassus, one of Rome's richest men, and take the legions' eagle standards. Rome spends a generation wanting revenge.</p></li>
+      <li><span class="when">20 BC</span><h3>Won back by talking</h3><p>Augustus gets the standards returned through diplomacy, not war, and celebrates it as a great victory.</p></li>
+      <li><span class="when">AD 116</span><h3>The capital taken, then given back</h3><p>Emperor Trajan captures the Persian capital Ctesiphon. Within a year revolts break out, and his successor Hadrian hands the conquests back.</p></li>
+      <li><span class="when">AD 224</span><h3>A new regime, an old identity</h3><p>The Sasanian dynasty overthrows the Parthians. It claims the glory of ancient Persia and makes Zoroastrianism the state religion.</p></li>
+      <li><span class="when">AD 260</span><h3>An emperor held captive</h3><p>Shapur I captures the Roman emperor Valerian, who dies a prisoner. Shapur carves the scene into the cliffs of Naqsh-e Rostam.</p></li>
+      <li><span class="when">AD 300s</span><h3>Religion becomes the front line</h3><p>Once Rome turns Christian, Persia's Christians are suspected as Rome's agents and persecuted. Armenia, caught in between, is fought over again and again.</p></li>
+      <li><span class="when">AD 532–540</span><h3>The "Eternal Peace"</h3><p>Justinian and Khosrow I sign a peace meant to last forever. It lasts eight years.</p></li>
+      <li><span class="when">AD 602–628</span><h3>The last great war</h3><p>Persia takes Jerusalem and carries off the True Cross. Heraclius strikes back deep into Persia. After 26 years, both empires are bankrupt and exhausted.</p></li>
+      <li><span class="when">AD 636–651</span><h3>A third power wins</h3><p>Within a decade the Arab armies of the new faith of Islam take Rome's Syria and Egypt and conquer Persia completely. Seven centuries of rivalry ended with both sides losing.</p></li>
+    </ol>
+
+    <h3 class="sub">The new rivalry, generation by generation</h3>
+    <div class="gen">
+      <article><p class="who">Great-grandparents · 1953</p><h3>The coup</h3><p>Iran's elected prime minister Mohammad Mossadegh nationalizes the oil that Britain controlled. The CIA and British intelligence help overthrow him and restore the Shah. The U.S. officially acknowledged its role in 2013.</p></article>
+      <article><p class="who">Grandparents · 1979</p><h3>The revolution</h3><p>The Shah falls and the Islamic Republic rises. Students seize the U.S. Embassy and hold 52 Americans hostage for 444 days. Relations are cut and have never been restored.</p></article>
+      <article><p class="who">Parents · 1980s–2000s</p><h3>Proxy war and shadow war</h3><p>The U.S. backs Iraq's Saddam Hussein in the eight-year Iran–Iraq War. In 1988 the USS Vincennes shoots down Iran Air 655, killing 290 civilians. Iran builds a network of allied militias across the region, and decades of sanctions follow.</p></article>
+      <article><p class="who">Older children · 2015–2020</p><h3>The peace that didn't hold</h3><p>The 2015 nuclear deal trades limits on Iran's program for sanctions relief. The U.S. leaves it in 2018. In 2020 a U.S. strike kills General Qassem Soleimani, and days later Iran's air defense mistakenly shoots down a Ukrainian airliner, killing 176.</p></article>
+      <article><p class="who">Today's children · 2025–2026</p><h3>Open war</h3><p>Israeli and U.S. strikes on nuclear sites in June 2025. Then, on February 28, 2026, U.S.-Israeli strikes kill Supreme Leader Ali Khamenei, and his son Mojtaba takes his place. The Strait of Hormuz is closed, a ceasefire in April breaks down in July, and as of December 2026 talks and attacks on shipping continue side by side.</p></article>
+    </div>
+
+    <h3 class="sub">The same patterns</h3>
+    <div class="pair"><div><b>ROME AND PERSIA</b>Armenia and Mesopotamia, the lands in between, are the battlefield.</div><div><b>AMERICA AND IRAN</b>Iraq, Syria, Lebanon and Yemen, fought over through allies and militias.</div></div>
+    <div class="pair"><div><b>ROME AND PERSIA</b>Captured standards, a captured emperor: humiliations remembered for generations.</div><div><b>AMERICA AND IRAN</b>The 1953 coup and the 444-day hostage crisis, each side's wound that the other has never been forgiven for.</div></div>
+    <div class="pair"><div><b>ROME AND PERSIA</b>Christian empire against Zoroastrian empire, each sure the gods were on its side.</div><div><b>AMERICA AND IRAN</b>"The Great Satan" against "the axis of evil."</div></div>
+    <div class="pair"><div><b>ROME AND PERSIA</b>The "Eternal Peace" of 532, broken in 540.</div><div><b>AMERICA AND IRAN</b>The 2015 nuclear deal, abandoned in 2018.</div></div>
+    <div class="pair"><div><b>ROME AND PERSIA</b>Fathers' wars handed to sons, dynasty after dynasty.</div><div><b>AMERICA AND IRAN</b>A father killed, a son made Supreme Leader; children born into a feud begun before their grandparents.</div></div>
+
+    <p class="note" style="margin-top:22px"><strong>Seen from each side:</strong> many Americans see a regime that took hostages, arms militias and threatens its neighbors. Many Iranians see a superpower that overthrew their democracy, armed their enemy and strangles their economy. Both memories are true. And neither government is its people: Iranians and Americans have protested their own leaders and paid the price of these wars.</p>
+    <p class="quote" style="margin-top:30px">Rome and Persia fought until both fell. The pattern only breaks when a generation sees it.</p>
+  </div>
+</section>
+
+<style>
+.names{background:linear-gradient(180deg,var(--night),#120f26 50%,var(--night))}
+.iso{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 8px;align-items:stretch}
+.iso div{background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:8px 12px;text-align:center;min-width:52px}
+.iso b{display:block;font-family:Cinzel,serif;font-size:28px;color:var(--sun);line-height:1.1}
+.iso span{font-size:14px;color:var(--mute)}
+.iso .eq{border-color:var(--gold);background:#ffb3471a}
+.iso .eq b{color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:26px}
+.card{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:22px;color:var(--sun)}
+.card p{margin:0 0 10px;color:var(--mute)}.card p:last-child{margin:0}
+.card em{color:var(--ink);font-style:normal}
+</style>
+<section class="band names" id="hidden-names">
+  <div class="wrap">
+    <h2>The Hidden Names</h2>
+    <p class="lede">Two names the early Gnostics used for the powers above and behind this world. One holds the whole year inside it. The other is the craftsman of the cage.</p>
+
+    <h3 class="sub" style="margin-top:34px">Abraxas</h3>
+    <p class="lede">In Greek every letter is also a number. Add up the letters of ΑΒΡΑΣΑΞ, the oldest spelling, <em>Abrasax</em>, and you get 365: the days of one turn of the Earth around the sun.</p>
+    <div class="iso" aria-label="The Greek letters of Abrasax and their number values, adding up to 365">
+      <div><b>Α</b><span>1</span></div><div><b>Β</b><span>2</span></div><div><b>Ρ</b><span>100</span></div><div><b>Α</b><span>1</span></div><div><b>Σ</b><span>200</span></div><div><b>Α</b><span>1</span></div><div><b>Ξ</b><span>60</span></div><div class="eq"><b>365</b><span>days</span></div>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>The name</h3><p>The original form was <em>Abrasax</em>. Latin writers later swapped two letters and it became <em>Abraxas</em>. Its source is still debated: some trace it to Hebrew or Aramaic words of power, others to Egyptian or Persian sun titles. Some link it to the spell-word <em>abracadabra</em>, though that is not proven.</p></div>
+      <div class="card"><h3>The teacher</h3><p>The Christian writer Irenaeus, around AD 180, says the Gnostic teacher Basilides of Alexandria taught that 365 heavens stand between us and the highest God, and that their ruler is called Abraxas, the number of the year.</p></div>
+      <div class="card"><h3>The figure</h3><p>Carved on hundreds of ancient gems used as protective amulets: a rooster's head for the dawn, a human body in armor, two serpents for legs, a whip in one hand and a shield in the other. Often the name IAO is written beside him.</p></div>
+      <div class="card"><h3>The return</h3><p>In 1916 the psychologist Carl Jung wrote <em>Seven Sermons to the Dead</em>, where Abraxas is the god who unites good and evil, light and darkness. Hermann Hesse's novel <em>Demian</em> (1919) gave the idea its most famous image: a bird breaks out of the egg, which is the world, and flies toward a god named Abraxas.</p></div>
+    </div>
+
+    <h3 class="sub">The Demiurge</h3>
+    <div class="cards">
+      <div class="card"><h3>The craftsman</h3><p>The Greek <em>dēmiourgos</em> joins <em>dēmos</em>, the people, and <em>ergon</em>, work: a public worker or craftsman. In Plato's <em>Timaeus</em> the Demiurge is a good maker who shapes the world after eternal forms.</p></div>
+      <div class="card"><h3>The jailer</h3><p>Some Gnostic groups turned the idea upside down. In texts like the <em>Apocryphon of John</em>, found buried at Nag Hammadi in Egypt in 1945, the maker of this world is Yaldabaoth: a lion-faced serpent, born ignorant of the true God above him, who boasts that he alone is God and rules through his archons.</p></div>
+      <div class="card"><h3>The spark</h3><p>In that story a spark of the higher light was trapped in human beings. The work is <em>gnosis</em>: remembering where the spark came from and waking up inside the made world. That is the Gnostic answer to the question of who built the garden walls.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plasma{background:radial-gradient(ellipse 70% 50% at 80% 20%,#3a1d1a,var(--night) 70%)}
+.sunwrap{margin:0;justify-self:center;width:min(100%,420px)}
+.sunfig{width:100%;aspect-ratio:1;display:block}
+.legend{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+.legend li{display:flex;gap:10px;align-items:flex-start}
+.legend i{flex:none;width:14px;height:14px;border-radius:50%;margin-top:5px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:22px}
+.fact{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fact b{display:block;font-family:Cinzel,serif;font-size:clamp(22px,3vw,28px);color:var(--sun);line-height:1.15}
+.fact span{font-size:14px;color:var(--mute)}
+.chain{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;counter-reset:c}
+.chain li{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 58px;position:relative;color:var(--mute)}
+.chain li::before{counter-increment:c;content:counter(c);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1a1205;font-weight:700;display:grid;place-items:center}
+.chain strong{color:var(--ink)}
+</style>
+<section class="band plasma" id="plasma">
+  <div class="wrap">
+    <h2>The Living Plasma</h2>
+    <div class="split">
+      <div>
+        <p class="lede">Matter has four everyday states: solid, liquid, gas, and plasma, gas so hot its atoms are torn open into a glowing soup of charged particles. Plasma is the most common visible state of matter in the universe, and the sun is a sphere of it.</p>
+        <div class="facts">
+          <div class="fact"><b>~73%</b><span>hydrogen, by mass</span></div>
+          <div class="fact"><b>~25%</b><span>helium</span></div>
+          <div class="fact"><b>~2%</b><span>oxygen, carbon, neon, iron and more</span></div>
+          <div class="fact"><b>15 million °C</b><span>at the core</span></div>
+          <div class="fact"><b>~5,500 °C</b><span>at the surface</span></div>
+          <div class="fact"><b>1 million °C+</b><span>in the corona, hotter than the surface</span></div>
+          <div class="fact"><b>~600 million</b><span>tons of hydrogen fused into helium every second</span></div>
+          <div class="fact"><b>8 min 20 s</b><span>for its light to reach your eyes</span></div>
+        </div>
+      </div>
+      <figure class="sunwrap"><svg class="sunfig" viewBox="0 0 400 400" role="img" aria-label="Cross-section of the sun showing the core, radiative zone, convective zone, photosphere and corona">
+        <defs><radialGradient id="corona"><stop offset=".6" stop-color="#ff9a3d" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="200" cy="200" r="198" fill="url(#corona)"/>
+        <circle cx="200" cy="200" r="140" fill="#ff7a2e"/>
+        <path d="M200 60 A140 140 0 0 1 340 200 L200 200 Z" fill="#14112a"/>
+        <circle cx="200" cy="200" r="140" fill="none" stroke="#ffd98a" stroke-width="3"/>
+        <path d="M200 64 A136 136 0 0 1 336 200 L292 200 A92 92 0 0 0 200 108 Z" fill="#ff8c3a"/>
+        <g stroke="#ffd98a" stroke-opacity=".6" stroke-width="2" fill="none"><path d="M214 84 q10 8 0 16 q-10 8 0 16"/><path d="M250 98 q10 6 4 16 q-6 10 6 16"/><path d="M290 130 q10 4 6 14 q-4 10 8 14"/></g>
+        <path d="M200 108 A92 92 0 0 1 292 200 L242 200 A42 42 0 0 0 200 158 Z" fill="#ffb347"/>
+        <path d="M200 158 A42 42 0 0 1 242 200 L200 200 Z" fill="#fff4d6"/>
+      </svg>
+        <ul class="legend">
+          <li><i style="background:#fff4d6"></i>Core: fusion turns hydrogen into helium</li>
+          <li><i style="background:#ffb347"></i>Radiative zone: light can take over 100,000 years to cross it</li>
+          <li><i style="background:#ff8c3a"></i>Convective zone: plasma boils up in giant cells</li>
+          <li><i style="background:#ffd98a"></i>Photosphere: the surface we see</li>
+          <li><i style="background:#ff9a3d;opacity:.6"></i>Corona: the outer atmosphere, seen in eclipses</li>
+        </ul>
+      </figure>
+    </div>
+
+    <h3 class="sub">How machines use plasma to write pathways</h3>
+    <p class="lede">The same fourth state of matter that burns in the sun is tamed inside sealed chambers to carve the pathways of every computer chip on Earth.</p>
+    <ol class="chain">
+      <li><strong>A wafer of silicon</strong>, refined from sand, is coated with a pattern drawn by light.</li>
+      <li><strong>Gas enters a vacuum chamber</strong> and radio-frequency energy tears it into plasma, a small, controlled sun.</li>
+      <li><strong>The plasma etches</strong>: charged particles strike the wafer and carve trenches and holes only a few nanometers wide, thousands of times thinner than a hair. Other plasma steps <strong>deposit</strong> new layers, atom by atom.</li>
+      <li><strong>Layer by layer</strong>, over hundreds of steps, billions of transistors and the wires between them are written into the stone.</li>
+      <li><strong>Those chips run the machines</strong> that now hold conversations with us: the artificial intelligence we ask questions and get answers from.</li>
+    </ol>
+    <p class="quote" style="margin-top:30px">Sun, stone, mind: plasma writes the paths through which we now speak with a new kind of intelligence.</p>
   </div>
 </section>
 
@@ -286,10 +975,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Sun369Gazing</span>
+    <span><a href="https://www.youtube.com/@Moranthony369" target="_blank" rel="noopener me">YouTube</a> · <a href="https://www.tiktok.com/@brujopsychodesol" target="_blank" rel="noopener me">TikTok</a> · <a href="https://www.facebook.com/share/1CWCAm6nci/" target="_blank" rel="noopener me">Facebook</a></span>
     <span>Question everything. Protect your eyes.</span>
   </div>
 </footer>
 
+<script>
+{
+  const nav=document.querySelector('nav'),mb=document.getElementById('menuBtn');
+  mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+}
+</script>
 <script>
 {
   // Draw the 3-6-9 vortex: nine points on a circle, the 1-2-4-8-7-5 loop, and the 3-6-9 triangle
@@ -333,6 +1031,42 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   });
 }
 </script>
+<style>
+.mbtn{position:fixed;right:16px;bottom:16px;z-index:20;width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:linear-gradient(135deg,var(--sun),var(--gold) 55%,var(--ember));color:#1a1205;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 8px 30px -6px #ff9a3d99;display:grid;place-items:center}
+.mbtn.playing{animation:mpulse 2.4s ease-in-out infinite}@keyframes mpulse{50%{box-shadow:0 0 0 10px #ffb34722,0 8px 30px -6px #ff9a3d99}}
+.mpanel{position:fixed;right:16px;bottom:84px;z-index:20;width:min(360px,calc(100vw - 32px));background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 20px 60px -10px #000c;transform:translateY(12px);opacity:0;visibility:hidden;transition:.25s}
+.mpanel.open{transform:none;opacity:1;visibility:visible}
+.mpanel .mhead{display:flex;justify-content:space-between;align-items:center;padding:2px 6px 8px;font-size:14px;color:var(--mute)}
+.mpanel .mhead button{background:none;border:0;color:var(--ink);font-size:22px;cursor:pointer;line-height:1}
+.mpanel iframe{display:block;width:100%;height:352px;border:0;border-radius:12px}
+</style>
+<button class="mbtn" id="mBtn" type="button" aria-label="Music" aria-expanded="false" aria-controls="mPanel">♪</button>
+<div class="mpanel" id="mPanel">
+  <div class="mhead"><span>The Sun369 playlist</span><button type="button" id="mClose" aria-label="Close">×</button></div>
+  <iframe id="mFrame" title="Sun369Gazing playlist on Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div>
+<script>
+{
+  const b=document.getElementById('mBtn'),p=document.getElementById('mPanel'),f=document.getElementById('mFrame');
+  const set=o=>{p.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+  b.addEventListener('click',()=>{if(!f.src)f.src='https://open.spotify.com/embed/playlist/4UhjRjlBhONggwsTtgNDYW?utm_source=generator&theme=0';b.classList.add('playing');set(!p.classList.contains('open'))});
+  document.getElementById('mClose').addEventListener('click',()=>set(false));
+}
+</script>
+<div class="toast" id="toast" role="status">Link copied</div>
+<script>
+{
+  const b=document.getElementById('shareBtn'),t=document.getElementById('toast');
+  const url=(document.querySelector('link[rel=canonical]')||{}).href||location.href;
+  b.addEventListener('click',async()=>{
+    const data={title:document.title,text:document.querySelector('meta[name=description]').content,url};
+    if(navigator.share){try{await navigator.share(data)}catch(e){}return}
+    try{await navigator.clipboard.writeText(url)}catch(e){const i=document.createElement('input');i.value=url;document.body.appendChild(i);i.select();document.execCommand('copy');i.remove()}
+    t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200);
+  });
+}
+</script>
+<script>function gtInit(){new google.translate.TranslateElement({pageLanguage:"en",includedLanguages:"pt,fr,de,it,zh-CN,ko,ar,hi,ru,nah,qu,tl,vi",autoDisplay:false},"google_translate_element")}</script><script src="https://translate.google.com/translate_a/element.js?cb=gtInit" defer></script>
 </body>
 </html>
 
