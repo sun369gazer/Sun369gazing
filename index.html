@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sun369Gazing — A signal for deep minds</title>
+<meta name="description" content="Sun369Gazing is a gathering place for minds that have gone down many rabbit holes — sungazing, sacred geometry, and the questions that don't fit anywhere else.">
+<meta property="og:title" content="Sun369Gazing">
+<meta property="og:description" content="A signal for minds that have gone down many rabbit holes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='22' fill='%23ffb347'/%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%23ffb347' stroke-width='5'/%3E%3C/svg%3E">
+<style>
+:root{--night:#0b0a14;--deep:#14112a;--gold:#ffb347;--sun:#ffd98a;--ember:#ff6a3d;--ink:#f3ede2;--mute:#a9a1b8;--line:#2a2545}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 .5em;text-wrap:balance}
+a{color:var(--sun)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,9vw,110px) 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#0b0a14cc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px}
+.logo{font-family:Cinzel,serif;font-weight:700;letter-spacing:.04em;color:var(--ink);text-decoration:none;font-size:18px}
+.logo b{color:var(--gold)}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{color:var(--mute);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--ink)}
+.cta-sm{background:var(--gold);color:#1a1205!important;padding:8px 16px;border-radius:999px;font-weight:600}
+@media(max-width:600px){nav .links a:not(.cta-sm){display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Sun<b>369</b>Gazing</a>
+    <div class="links">
+      <a href="#pillars">The 3·6·9</a>
+      <a href="#signal">The Signal</a>
+      <a href="#practice">The Practice</a>
+      <a class="cta-sm" href="#join">Join</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;padding:clamp(40px,7vw,90px) 0 clamp(60px,8vw,100px);background:radial-gradient(ellipse 70% 60% at 50% 38%,#3a1d2a 0%,#1a1230 45%,var(--night) 80%)}
+.hero .wrap{display:grid;justify-items:center;text-align:center}
+.sigil{width:min(78vw,420px);aspect-ratio:1;margin-bottom:28px}
+.sigil .spin{transform-origin:200px 200px;animation:spin 90s linear infinite}
+.sigil .pulse{transform-origin:200px 200px;animation:pulse 5s ease-in-out infinite}
+.sigil .tri{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s 0.6s ease forwards}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.06);opacity:.85}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1{font-size:clamp(36px,7vw,64px)}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:clamp(17px,2.2vw,20px);color:var(--mute);max-width:36ch;margin:0 0 30px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--sun),var(--gold) 50%,var(--ember));color:#1a1205;font-weight:600;text-decoration:none;padding:15px 30px;border-radius:999px;font-size:17px;box-shadow:0 10px 40px -10px #ff8a3d99}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <svg class="sigil" viewBox="0 0 400 400" role="img" aria-label="A glowing sun inside a circle of nine points joined by the 3-6-9 triangle">
+      <defs>
+        <radialGradient id="sunG" cx="50%" cy="45%" r="55%">
+          <stop offset="0" stop-color="#fff4d6"/><stop offset=".45" stop-color="#ffd98a"/><stop offset=".8" stop-color="#ff9a3d"/><stop offset="1" stop-color="#ff6a3d"/>
+        </radialGradient>
+        <radialGradient id="haloG"><stop offset="0" stop-color="#ffb347" stop-opacity=".5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="200" cy="200" r="190" fill="url(#haloG)"/>
+      <g class="spin" fill="none" stroke="#ffb347" stroke-opacity=".28" stroke-width="1">
+        <!-- seed of life -->
+        <circle cx="200" cy="200" r="60"/><circle cx="260" cy="200" r="60"/><circle cx="140" cy="200" r="60"/>
+        <circle cx="230" cy="148" r="60"/><circle cx="170" cy="148" r="60"/><circle cx="230" cy="252" r="60"/><circle cx="170" cy="252" r="60"/>
+        <circle cx="200" cy="200" r="150" stroke-opacity=".5"/><circle cx="200" cy="200" r="175" stroke-dasharray="2 8"/>
+      </g>
+      <g id="vortex"></g>
+      <circle class="pulse" cx="200" cy="200" r="44" fill="url(#sunG)"/>
+    </svg>
+    <h1>A signal for minds that went <span>down the rabbit hole</span></h1>
+    <p>Sungazing, sacred geometry, and the questions that don't fit anywhere else. If you found this place, you were probably looking for it.</p>
+    <a class="btn" href="#join">Answer the signal</a>
+  </div>
+</header>
+
+<style>
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+@media(max-width:800px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.pillar{background:var(--deep);border:1px solid var(--line);border-radius:20px;padding:30px 26px}
+.num{font-family:Cinzel,serif;font-size:56px;color:var(--gold);line-height:1;display:block;margin-bottom:10px}
+.pillar h3{font-size:24px}
+.pillar p{color:var(--mute);margin:0}
+.lede{color:var(--mute);max-width:62ch;font-size:18px}
+h2{font-size:clamp(30px,4.5vw,44px)}
+</style>
+<section class="band" id="pillars">
+  <div class="wrap">
+    <h2>The 3 · 6 · 9</h2>
+    <p class="lede">Three numbers that repeat through nature, geometry and the mind. Three doors into the same room.</p>
+    <div class="pillars">
+      <article class="pillar">
+        <span class="num">3</span>
+        <h3>Light</h3>
+        <p>The sun as teacher. Sunrise and sunset practice, what people notice, and an honest conversation about what it does and the risks it carries.</p>
+      </article>
+      <article class="pillar">
+        <span class="num">6</span>
+        <h3>Geometry</h3>
+        <p>The Flower of Life, the vortex of 1-2-4-8-7-5, the hexagon in the honeycomb. The patterns underneath things, drawn, shared and argued over.</p>
+      </article>
+      <article class="pillar">
+        <span class="num">9</span>
+        <h3>Mind</h3>
+        <p>The discoveries you can't bring up at dinner. Dreams, symbols, synchronicities, theories. Bring what you found and see who else found it too.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.signal{background:linear-gradient(180deg,var(--night),#160f22 50%,var(--night))}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:800px){.split{grid-template-columns:minmax(0,1fr)}}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.checks li{display:flex;gap:14px;align-items:flex-start;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.checks li::before{content:"";flex:none;width:12px;height:12px;margin-top:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.quote{font-family:Cinzel,serif;font-size:clamp(24px,3.4vw,34px);line-height:1.3;color:var(--sun);margin:0 0 18px}
+</style>
+<section class="band signal" id="signal">
+  <div class="wrap split">
+    <div>
+      <h2>Like a QR code for the mind</h2>
+      <p class="quote">Most people scan right past it. A few stop, because they recognize the pattern.</p>
+      <p class="lede">This isn't a place to be told what's true. It's a place to compare notes with people who've been asking the same questions, at the same speed, for years.</p>
+    </div>
+    <ul class="checks" aria-label="You might belong here if">
+      <li>You've spent nights following one question into ten more.</li>
+      <li>You see patterns in numbers, shapes and timing that others miss.</li>
+      <li>You've searched forums and strangers for people who think like you.</li>
+      <li>You'd rather question reality than accept the easy version of it.</li>
+      <li>You want to share what you've found, and hear what others found.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.note{border-left:4px solid var(--ember);background:#ff6a3d14;border-radius:0 14px 14px 0;padding:18px 22px;margin-top:26px;max-width:70ch}
+.note strong{color:var(--ember)}
+.note p{margin:0}
+</style>
+<section class="band" id="practice">
+  <div class="wrap">
+    <h2>The Practice</h2>
+    <p class="lede">Sungazing means looking toward the sun, usually in the first and last light of the day. It's an ancient practice, and not everyone will take the risk. You don't have to. Plenty of people here come for the geometry and the conversation alone.</p>
+    <div class="note" role="note">
+      <p><strong>Read this first.</strong> Eye doctors warn that looking directly at the sun can permanently damage the retina (solar retinopathy), sometimes without pain while it happens. Nothing on this site is medical advice, and no one here will pressure you to gaze. If you choose to explore it, that choice and its risks are yours. Look after your eyes.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.join{background:radial-gradient(ellipse 80% 70% at 50% 100%,#3a1d2a,var(--night) 70%)}
+.join .wrap{max-width:640px;text-align:center}
+form{display:grid;gap:14px;margin-top:28px;text-align:left}
+label{font-size:15px;color:var(--mute);display:grid;gap:6px}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:50px;width:100%}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;cursor:pointer;border:0}
+form .btn{width:100%;margin-top:6px}
+.hidden{display:none}
+.thanks{background:var(--deep);border:1px solid var(--gold);border-radius:16px;padding:22px;margin-top:24px}
+</style>
+<section class="band join" id="join">
+  <div class="wrap">
+    <h2>Answer the signal</h2>
+    <p class="lede" style="margin-inline:auto">The full community (discussion board, shared discoveries and private chat) is being built now. Leave your email to be one of the first inside.</p>
+    <form name="join" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="joinForm">
+      <input type="hidden" name="form-name" value="join">
+      <p class="hidden"><label>Leave this empty <input name="bot-field"></label></p>
+      <label>Name or alias <input name="name" autocomplete="nickname" required></label>
+      <label>Email <input type="email" name="email" autocomplete="email" required></label>
+      <label>Which rabbit hole brought you here? (optional) <textarea name="rabbit_hole"></textarea></label>
+      <button class="btn" type="submit">Join the first circle</button>
+    </form>
+    <div class="thanks hidden" id="thanks" role="status">
+      <h3>Signal received.</h3>
+      <p style="margin:0;color:var(--mute)">You're on the list. We'll reach out when the doors open.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Sun369Gazing</span>
+    <span>Question everything. Protect your eyes.</span>
+  </div>
+</footer>
+
+<script>
+{
+  // Draw the 3-6-9 vortex: nine points on a circle, the 1-2-4-8-7-5 loop, and the 3-6-9 triangle
+  const g = document.getElementById('vortex'), ns = 'http://www.w3.org/2000/svg', R = 150, C = 200;
+  const pt = n => { const a = (n % 9) * 40 * Math.PI / 180 - Math.PI / 2; return [C + R * Math.cos(a), C + R * Math.sin(a)]; };
+  const P = n => pt(n === 9 ? 0 : n);
+  const path = (nums, cls, color, w, op) => {
+    const el = document.createElementNS(ns, 'path');
+    el.setAttribute('d', nums.map((n, i) => (i ? 'L' : 'M') + P(n).join(' ')).join(' ') + ' Z');
+    el.setAttribute('fill', 'none'); el.setAttribute('stroke', color);
+    el.setAttribute('stroke-width', w); el.setAttribute('stroke-opacity', op);
+    el.setAttribute('stroke-linejoin', 'round');
+    if (cls) el.setAttribute('class', cls);
+    g.appendChild(el);
+  };
+  path([1, 2, 4, 8, 7, 5], '', '#c8b6ff', 1.2, .45);
+  path([3, 6, 9], 'tri', '#ffb347', 2.5, .95);
+  for (let n = 1; n <= 9; n++) {
+    const [x, y] = P(n), key = n % 3 === 0;
+    const c = document.createElementNS(ns, 'circle');
+    c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', key ? 13 : 10);
+    c.setAttribute('fill', key ? '#ffb347' : '#14112a'); c.setAttribute('stroke', key ? '#ffd98a' : '#c8b6ff'); c.setAttribute('stroke-width', 1.5);
+    g.appendChild(c);
+    const t = document.createElementNS(ns, 'text');
+    t.setAttribute('x', x); t.setAttribute('y', y + 5); t.setAttribute('text-anchor', 'middle');
+    t.setAttribute('font-family', 'Cinzel, serif'); t.setAttribute('font-size', key ? 15 : 13); t.setAttribute('font-weight', 700);
+    t.setAttribute('fill', key ? '#1a1205' : '#e8e0ff'); t.textContent = n;
+    g.appendChild(t);
+  }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Submit to Netlify Forms without leaving the page
+  const form = document.getElementById('joinForm'), thanks = document.getElementById('thanks');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() })
+      .then(r => { if (!r.ok) throw 0; form.classList.add('hidden'); thanks.classList.remove('hidden'); })
+      .catch(() => { btn.disabled = false; btn.textContent = 'Something went wrong. Try again'; });
+  });
+}
+</script>
+</body>
+</html>
